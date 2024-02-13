@@ -1,6 +1,8 @@
 import React from 'react';
 import { AddPack } from 'app/components/pack/AddPack';
-import { AuthWrapper } from 'auth/authWrapper';
+import { AuthWrapper } from 'app/auth/AuthWrapper';
+
+// export const runtime = 'experimental-edge'
 
 function CreatePack() {
   return <AddPack />;
