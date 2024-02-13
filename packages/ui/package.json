@@ -12,7 +12,7 @@
     "dist"
   ],
   "scripts": {
-    "build": "tamagui-build",
+    "build": "node init && tamagui-build",
     "watch": "tamagui-build --watch",
     "clean": "rm -rf dist types node_modules",
     "postinstall": "yarn run build"
