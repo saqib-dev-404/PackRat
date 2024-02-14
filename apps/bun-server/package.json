@@ -1,9 +1,9 @@
 {
   "name": "bun-server",
   "scripts": {
-    "start": "bun ./dist/index.js",
-    "dev": "bun --watch ./src/index.ts",
-    "build": "tsc"
+    "start": "node init && bun ./dist/index.js",
+    "dev": "node init && bun --watch ./src/index.ts",
+    "build": "node init && tsc"
   },
   "devDependencies": {
     "typescript": "^5.2.2"
